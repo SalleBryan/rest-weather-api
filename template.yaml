@@ -26,6 +26,7 @@ Globals:
       Variables:
         TABLE_NAME: !Ref WeatherTable
   Api:
+    OpenApiVersion: "3.0.1"  # without it SAM also makes a public "Stage" stage, which has no throttle
     Cors:                     # lets the web dashboard (web/index.html) call the API from a browser
       AllowOrigin: "'*'"
       AllowMethods: "'GET,POST,PUT,DELETE,OPTIONS'"
